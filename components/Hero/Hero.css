@@ -1,0 +1,3 @@
+.hero-desc{
+    background: linear-gradient(-180deg, var(--hero-gradient1), var(--background), var(--background), var(--background));
+}

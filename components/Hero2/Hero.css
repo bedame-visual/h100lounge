@@ -1,0 +1,19 @@
+section.hero *{
+    transition: all .4s;
+}
+
+section.hero{
+    background: url(../../public/image/hero-bg.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.background-overlay{
+    background: linear-gradient(228deg,#0000 0%,#000000e6 87%);
+}
+
+.hero-link:hover div svg{
+    transition: all .4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    transform: rotate(45deg) !important;
+}
