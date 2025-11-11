@@ -28,7 +28,7 @@ A modern, full-stack restaurant website built with Next.js, featuring a contempo
 - **Modern UI**: shadcn/ui components with Tailwind CSS
 - **Performance**: Optimized with Next.js App Router and server components
 
-## 🚀 Getting Started
+<!-- ## 🚀 Getting Started
 
 ### Prerequisites
 - Node.js 18+ 
@@ -201,4 +201,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 🆘 Support
 
-For support, please contact the development team or create an issue in the repository.
+For support, please contact the development team or create an issue in the repository. -->
